@@ -1,0 +1,134 @@
+<!doctype html>
+<html class="no-js" lang="">
+
+<head>
+    <!-- Codificación -->
+    <meta charset="utf-8">
+
+    <!-- Titulo para el navegador y los buscadores-->
+    <title>Registro | Proyecto final HTML</title>
+
+    <!-- Descripción de la página para los buscadores -->
+    <meta name="description" content="Introduce tus datos para poder registrarte">
+
+    <!-- Para que la web sea responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Favicon de la página -->
+    <link rel="apple-touch-icon" sizes="57x57" href="/favicon/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="/favicon/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="/favicon/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="/favicon/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="/favicon/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="/favicon/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="/favicon/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="/favicon/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192"  href="/favicon/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+    <link rel="manifest" href="/favicon/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+
+    <!-- Conexión con plantillas estilo css -->
+    <link rel="stylesheet" href="css/normalize.css">
+    <!-- <link rel="stylesheet" href="css/style.css"> -->
+
+    <!-- Conexión con  webmanifest para que la web sea progressive-->
+    <link rel="manifest" href="site.webmanifest">
+
+    <!-- Color del banner para los dispositivos moviles -->
+    <meta name="theme-color" content="#fafafa">
+
+    <!-- Autor de la página -->
+    <meta name="author" content="Miguel Corredera Aceves">
+</head>
+
+<body>
+  <header>
+    <p>
+      <nav>
+        <img src="../img/global/logotipo.png" loading="lazy" width="50" height="50" alt="Logotipo de la aplicación">
+        <a href="../index.html">Home</a>
+        <a href="./quienes_somos.html">Quiénes somos</a>
+        <a href="./cursos.html">Cursos</a>
+        <a href="./blog.html">Blog</a>
+        Registro
+        <a href="./login.html">Login</a>
+        <a href="./contacto.html">Contacto</a>
+      </nav>
+    </p>
+    <hr>
+  </header>
+  <main>
+    <h1>Para poder acceder a la academia necesitamos que te registres</h1>
+    <form action="post" method="get" enctype="multipart/form-data">
+      <fieldset>
+        <legend>Registro</legend>
+        <article>
+          <p>
+            <label for="name">Nombre completo</label> <br>
+            <input type="text" name="nombre" placeholder="Nombre y apellidos" size="20" autocomplete="off" id="name">
+          </p>
+        </article>
+        <article>
+          <p>
+            <label for="birth_date">Fecha de nacimiento</label> <br>
+            <input type="date" name="fecha_nacimiento" id="birth_date">
+          </p>
+        </article>
+        <article>
+          <p>
+            <label for="email">Correo electrónico</label> <br>
+            <input type="email" name="correo_electronico" placeholder="ejemplo@gmail.com" id="email" required>
+          </p>
+        </article>
+        <article>
+          <p>
+            <label for="adress">Dirección</label> <br>
+            <input type="text" name="direccion" id="adress">
+          </p>
+        </article>
+        <article>
+          <p>
+            <label for="webpage">Página Web</label> <br>
+            <input type="text" name="pagina_web" id="webpage">
+          </p>
+        </article>
+        <article>
+          <p>
+            <label for="photo">Selecciona una foto tuya</label>
+            <input type="file" name="foto" id="photo">
+          </p>
+        </article>
+        <article>
+          <p>
+            <label for="biography">Biografía</label><br>
+            <textarea name="biography" id="biography" cols="60" rows="5" placeholder="Introduce una breve biografía sobre tí."></textarea>
+          </p>
+        </article>
+      </fieldset>
+      <article>
+        <p>
+          <button>Registrarse</button>
+        </p>
+      </article>
+    </form>
+  </main>
+
+  <footer>
+    <hr>
+    <p>
+      © 2026 - Todos los derechos reservados
+    </p>
+    <p>
+      <a href="./aviso_legal.html">Aviso legal</a>
+    </p>
+  </footer>  
+
+</body>
+
+</html>
